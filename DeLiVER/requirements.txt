@@ -1,0 +1,6 @@
+-r ../requirements.txt
+torchvision
+Pillow
+opencv-python
+tabulate
+tensorboard
